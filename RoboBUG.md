@@ -13,6 +13,15 @@ All artwork and sounds used in the game are open sourced, licensed under a Creat
 
 ***
 
+
+**Controls**
+* Arrow Keys - Movement
+* Left Control - Throw Active Tool
+* Tab - Change Active Tool
+
+
+***
+
 **Levels**
 
 The RoboBUG game is composed of five different levels, each of which requires the player to use a different debugging technique.
@@ -44,3 +53,11 @@ The player has access to five tools that are used in various different levels.
   * The breakpointer is used exclusively in the fifth level, where it is used to toggle breakpoints that are used in the debugger system.
 * Warper
   * The warper allows the player to leap from function to function and examine different regions of code. For example, in the fourth level, it allows the player to observe the code that has been commented out and identified as the faulty region.
+
+***
+
+
+**Points**
+
+Players are awarded points based on their efficiency at completing each level. Points are awarded at the end of a level based on how quickly the level was completed. Players lose points every time they throw a bugcatcher tool at a line of code that does not have a bug.
+
