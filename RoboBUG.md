@@ -65,7 +65,7 @@ The player has access to five tools that are used in various different levels.
 </br>
 * **Breakpointer** 
 
-    ![](i.imgur.com/iwgZXQ4.png)
+    ![](http://i.imgur.com/iwgZXQ4.png)
   * The breakpointer is used exclusively in the fifth level, where it is used to toggle breakpoints that are used in the debugger system.
 
 </br>
